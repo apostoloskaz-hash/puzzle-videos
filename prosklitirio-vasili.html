@@ -555,12 +555,15 @@
                 <p id="rsvp-success-msg" class="text-sm text-slate-600 font-medium"></p>
 
                 <div class="pt-2 flex flex-col sm:flex-row gap-2 justify-center">
-                    <a id="btn-share-rsvp" href="sms:+306977812105" class="btn-gold py-3 px-5 rounded-xl font-bold text-sm flex items-center justify-center gap-2 cursor-pointer no-underline">
+                    <a id="btn-share-rsvp" href="viber://chat?number=%2B306977812105" class="btn-gold py-3 px-5 rounded-xl font-bold text-sm flex items-center justify-center gap-2 cursor-pointer no-underline">
                         <span aria-hidden="true">📲</span>
-                        <span>Αποστολή απάντησης με μήνυμα</span>
+                        <span>Άνοιγμα Viber για απάντηση</span>
                     </a>
+                    <p class="text-xs text-slate-600 font-medium">
+                        Στη συνομιλία γράψε «Ναι, έρχομαι» ή «Δεν μπορούμε», μαζί με τον αριθμό ατόμων.
+                    </p>
                     <p class="text-xs text-slate-500">
-                        Αν δεν ανοίγει το μήνυμα, κάλεσε στο <a href="tel:+306977812105" class="font-bold text-[#0070D1] underline">697 781 2105</a>.
+                        Αν δεν ανοίγει το Viber, κάλεσε στο <a href="tel:+306977812105" class="font-bold text-[#0070D1] underline">697 781 2105</a>.
                     </p>
                     <button id="btn-reset-rsvp" class="py-2.5 px-4 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-xs cursor-pointer transition">
                         Αλλαγή απάντησης
@@ -1142,12 +1145,6 @@
             const CLS_NO = 'rsvp-choice p-3.5 rounded-2xl border-2 border-rose-500 bg-rose-50 text-rose-600 font-bold text-sm sm:text-base flex flex-col items-center justify-center gap-1 transition cursor-pointer shadow-sm';
             let lastRsvpSummary = '';
 
-            // SMS με έτοιμο κείμενο: το iOS θέλει "&body=", το Android "?body="
-            function buildSmsLink(text) {
-                const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
-                const sep = isIOS ? '&' : '?';
-                return 'sms:+306977812105' + sep + 'body=' + encodeURIComponent(text);
-            }
 
             choiceYes.addEventListener('click', () => {
                 attending = true;
@@ -1189,7 +1186,6 @@
                     rsvpSuccessMsg.textContent = `Θα μας λείψεις από την αποστολή, αλλά θα τα πούμε σύντομα!`;
                     lastRsvpSummary = `🛸 Απάντηση για τα γενέθλια του Βασίλη (Level 5):\nΠαρουσία: Δυστυχώς δεν θα μπορέσουμε αυτή τη φορά.`;
                 }
-                document.getElementById('btn-share-rsvp').href = buildSmsLink(lastRsvpSummary);
             });
 
             document.getElementById('btn-reset-rsvp').addEventListener('click', () => {
