@@ -565,12 +565,12 @@
 
             <div class="mt-5 pt-5 border-t border-slate-200 text-center space-y-2">
                 <p class="text-sm font-bold text-slate-700">Θέλεις να απαντήσεις στη μαμά;</p>
-                <a id="btn-share-rsvp" href="viber://chat?number=%2B306977812105" class="btn-gold py-3 px-5 rounded-xl font-bold text-sm inline-flex items-center justify-center gap-2 cursor-pointer no-underline">
+                <button type="button" id="btn-share-rsvp" class="btn-gold py-3 px-5 rounded-xl font-bold text-sm inline-flex items-center justify-center gap-2 cursor-pointer">
                     <span aria-hidden="true">📲</span>
-                    <span>Άνοιγμα Viber για απάντηση</span>
-                </a>
+                    <span>Αποστολή απάντησης στη μαμά (Viber)</span>
+                </button>
                 <p class="text-xs text-slate-600 font-medium">
-                    Στη συνομιλία γράψε «Ναι, έρχομαι» ή «Δεν μπορούμε», μαζί με τον αριθμό ατόμων.
+                    Διάλεξε πρώτα «Ναι» ή «Δεν μπορώ» και τον αριθμό ατόμων. Μετά πάτα το κουμπί, διάλεξε τη μαμά στη λίστα της Viber και πάτα αποστολή.
                 </p>
                 <p class="text-xs text-slate-500">
                     Αν δεν ανοίγει το Viber, κάλεσε στο <a href="tel:+306977812105" class="font-bold text-[#0070D1] underline">697 781 2105</a>.
@@ -1193,6 +1193,16 @@
                     rsvpSuccessMsg.textContent = `Θα μας λείψεις από την αποστολή, αλλά θα τα πούμε σύντομα!`;
                     lastRsvpSummary = `🛸 Απάντηση για τα γενέθλια του Βασίλη (Level 5):\nΠαρουσία: Δυστυχώς δεν θα μπορέσουμε αυτή τη φορά.`;
                 }
+            });
+
+            // Viber: ανοίγει τη λίστα κοινοποίησης με έτοιμη την απάντηση· επιλέγεις τη μαμά και στέλνεις
+            document.getElementById('btn-share-rsvp').addEventListener('click', (e) => {
+                e.preventDefault();
+                const count = document.getElementById('guests-count').value;
+                const text = attending
+                    ? `🚀 Γενέθλια Βασίλη (Level 5): ΝΑΙ, έρχομαι! Άτομα: ${count}`
+                    : `🛸 Γενέθλια Βασίλη (Level 5): Δυστυχώς δεν μπορούμε.`;
+                window.location.href = 'viber://forward?text=' + encodeURIComponent(text);
             });
 
             document.getElementById('btn-reset-rsvp').addEventListener('click', () => {
