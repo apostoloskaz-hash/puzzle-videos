@@ -557,7 +557,7 @@
                 <div class="pt-2 flex flex-col sm:flex-row gap-2 justify-center">
                     <button id="btn-share-rsvp" class="btn-gold py-3 px-5 rounded-xl font-bold text-sm flex items-center justify-center gap-2 cursor-pointer">
                         <span aria-hidden="true">📲</span>
-                        <span>Αποστολή απάντησης στο Viber</span>
+                        <span>Άνοιγμα Viber για απάντηση</span>
                     </button>
                     <button id="btn-reset-rsvp" class="py-2.5 px-4 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-xs cursor-pointer transition">
                         Αλλαγή απάντησης
@@ -1183,8 +1183,8 @@
 
             document.getElementById('btn-share-rsvp').addEventListener('click', () => {
                 audio.playCoin();
-                // Ανοίγει το Viber με έτοιμο κείμενο· ο καλεσμένος επιλέγει την επαφή του γονέα
-                window.location.href = 'viber://forward?text=' + encodeURIComponent(lastRsvpSummary);
+                // Ανοίγει απευθείας τη συνομιλία Viber με τον γονέα
+                window.location.href = 'viber://chat?number=%2B306977812105';
             });
 
             document.getElementById('btn-reset-rsvp').addEventListener('click', () => {
