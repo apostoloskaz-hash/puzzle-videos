@@ -557,7 +557,7 @@
                 <div class="pt-2 flex flex-col sm:flex-row gap-2 justify-center">
                     <button id="btn-share-rsvp" class="btn-gold py-3 px-5 rounded-xl font-bold text-sm flex items-center justify-center gap-2 cursor-pointer">
                         <span aria-hidden="true">📲</span>
-                        <span>Αντιγραφή απάντησης &amp; άνοιγμα Viber</span>
+                        <span>Αποστολή απάντησης στο Viber</span>
                     </button>
                     <button id="btn-reset-rsvp" class="py-2.5 px-4 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-xs cursor-pointer transition">
                         Αλλαγή απάντησης
@@ -754,8 +754,6 @@
 
         const audio = new AstroAudioEngine();
 
-        // Viber: άνοιγμα συνομιλίας με τον αριθμό +30 6977812105
-        const VIBER_LINK = 'viber://chat?number=%2B306977812105';
 
         /**
          * 2. PARTICLES & CONFETTI (Canvas)
@@ -1185,9 +1183,8 @@
 
             document.getElementById('btn-share-rsvp').addEventListener('click', () => {
                 audio.playCoin();
-                copyTextToClipboard(lastRsvpSummary);
-                // Ανοίγει απευθείας τη συνομιλία Viber με το τηλέφωνο του γονέα
-                setTimeout(() => { window.location.href = VIBER_LINK; }, 600);
+                // Ανοίγει το Viber με έτοιμο κείμενο· ο καλεσμένος επιλέγει την επαφή του γονέα
+                window.location.href = 'viber://forward?text=' + encodeURIComponent(lastRsvpSummary);
             });
 
             document.getElementById('btn-reset-rsvp').addEventListener('click', () => {
