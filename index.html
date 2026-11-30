@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Αποστολή: Γενέθλια Βασίλη - Level 5! 🚀</title>
+    <meta property="og:title" content="Γενέθλια Βασίλη - Level 5!">
+    <meta property="og:description" content="Πρόσκληση για τα γενέθλια του Βασίλη">
+    <meta property="og:image" content="https://apostoloskaz-hash.github.io/puzzle-videos/og-image.png">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Fredoka & Rubik -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --ps-blue: #0070D1;
+            --ps-dark-blue: #00439C;
+            --astro-cyan: #00E5FF;
+            --astro-gold: #FFD700;
+            --astro-white: #F8FAFC;
+        }
+
+        body {
+            font-family: 'Rubik', sans-serif;
+            background: radial-gradient(circle at 50% 0%, #103A7E 0%, #07193D 55%, #030B1E 100%);
+            background-color: #07193D;
+            color: #1E293B;
+            overflow-x: hidden;
+            min-height: 100vh;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        h1, h2, h3, .font-game {
+            font-family: 'Fredoka', 'Rubik', sans-serif;
+        }
+
+        /* Γυαλιστερό πλαστικό Astro Bot / PS5 Card Style */
+        .astro-card {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.97) 0%, rgba(240, 247, 255, 0.94) 100%);
+            border: 3px solid #FFFFFF;
+            box-shadow:
+                0 15px 35px -5px rgba(0, 112, 209, 0.45),
+                0 0 20px rgba(0, 229, 255, 0.25),
+                inset 0 2px 6px rgba(255, 255, 255, 1);
+            backdrop-filter: blur(12px);
+        }
+
+        /* 3D PlayStation style buttons */
+        .btn-ps {
+            background: linear-gradient(180deg, #0088FF 0%, #0060B8 100%);
+            border: 2px solid #5CE1E6;
+            box-shadow: 0 6px 0 #003A75, 0 10px 20px rgba(0, 112, 209, 0.4);
+            transition: all 0.12s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .btn-ps:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 0 #003A75, 0 14px 24px rgba(0, 229, 255, 0.5);
+        }
+        .btn-ps:active {
+            transform: translateY(4px);
+            box-shadow: 0 2px 0 #003A75, 0 4px 10px rgba(0, 112, 209, 0.4);
+        }
+
+        .btn-gold {
+            background: linear-gradient(180deg, #FFE44D 0%, #F59E0B 100%);
+            border: 2px solid #FFFBEB;
+            color: #451A03;
+            box-shadow: 0 6px 0 #B45309, 0 10px 20px rgba(245, 158, 11, 0.4);
+            transition: all 0.12s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .btn-gold:active {
+            transform: translateY(4px);
+            box-shadow: 0 2px 0 #B45309;
+        }
+
+        /* Animations για τον Astro Bot */
+        @keyframes hoverFloat {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-12px) rotate(1.5deg); }
+        }
+        .astro-hover {
+            animation: hoverFloat 3.2s ease-in-out infinite;
+        }
+
+        @keyframes astroJump {
+            0% { transform: translateY(0) scale(1, 1); }
+            20% { transform: translateY(8px) scale(1.12, 0.88); }
+            50% { transform: translateY(-42px) scale(0.92, 1.08) rotate(-6deg); }
+            75% { transform: translateY(-10px) scale(1.03, 0.97) rotate(4deg); }
+            100% { transform: translateY(0) scale(1, 1) rotate(0deg); }
+        }
+        .astro-jump-anim {
+            animation: astroJump 0.65s cubic-bezier(0.28, 0.84, 0.42, 1);
+        }
+
+        @keyframes capeWave {
+            0%, 100% { transform: skewX(0deg) scaleY(1); }
+            50% { transform: skewX(6deg) scaleY(0.95); }
+        }
+        .cape-anim {
+            transform-origin: top center;
+            animation: capeWave 1.4s ease-in-out infinite;
+        }
+
+        @keyframes eyeBlink {
+            0%, 92%, 100% { transform: scaleY(1); }
+            96% { transform: scaleY(0.1); }
+        }
+        .astro-eyes {
+            transform-origin: center 54px;
+            animation: eyeBlink 4s infinite;
+        }
+
+        @keyframes thrusterPulse {
+            0%, 100% { opacity: 0.85; transform: scaleY(1); }
+            50% { opacity: 1; transform: scaleY(1.25); }
+        }
+        .thruster-flame {
+            transform-origin: top center;
+            animation: thrusterPulse 0.25s infinite;
+        }
+
+        /* Νομίσματα (Coins) */
+        @keyframes coinSpin {
+            0%, 100% { transform: translateY(0px) scale(1); filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.8)); }
+            50% { transform: translateY(-7px) scale(1.08); filter: drop-shadow(0 0 16px rgba(255, 215, 0, 1)); }
+        }
+        .astro-coin {
+            animation: coinSpin 2.2s ease-in-out infinite;
+            cursor: pointer;
+            transition: transform 0.2s, opacity 0.3s;
+        }
+        .astro-coin:hover {
+            transform: scale(1.25) !important;
+        }
+        .coin-collected {
+            transform: scale(2) translateY(-30px) !important;
+            opacity: 0 !important;
+            pointer-events: none;
+        }
+
+        /* Αιωρούμενα PlayStation σύμβολα στο φόντο */
+        @keyframes floatSymbol {
+            0% { transform: translateY(105vh) rotate(0deg); opacity: 0; }
+            15% { opacity: 0.35; }
+            85% { opacity: 0.35; }
+            100% { transform: translateY(-15vh) rotate(360deg); opacity: 0; }
+        }
+        .bg-symbol {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            animation: floatSymbol linear infinite;
+        }
+
+        /* Λάμψη στο κείμενο */
+        .text-glow-cyan {
+            text-shadow: 0 0 12px rgba(0, 229, 255, 0.7);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #07193D;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0070D1;
+            border-radius: 9999px;
+        }
+
+        /* Σεβασμός σε όσους προτιμούν λιγότερη κίνηση */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+            }
+        }
+    </style>
+</head>
+<body class="relative antialiased selection:bg-cyan-400 selection:text-slate-900">
+
+    <!-- Canvas για Πυροτεχνήματα / Κονφετί / Αστέρια -->
+    <canvas id="fx-canvas" class="fixed inset-0 pointer-events-none z-50"></canvas>
+
+    <!-- Δυναμικό Φόντο με Σύμβολα PlayStation & Αστέρια -->
+    <div id="space-bg" class="fixed inset-0 overflow-hidden pointer-events-none z-0"></div>
+
+    <!-- =====================================================================
+         1. ΕΙΣΑΓΩΓΙΚΗ ΟΘΟΝΗ (MISSION START OVERLAY)
+    ====================================================================== -->
+    <div id="start-screen" class="fixed inset-0 z-40 flex flex-col items-center justify-center p-4 bg-gradient-to-b from-[#071D49]/95 via-[#04102B]/98 to-[#020817]/98 backdrop-blur-md transition-all duration-700">
+
+        <div class="relative max-w-md w-full astro-card rounded-[2.5rem] p-7 sm:p-9 text-center overflow-hidden border-4 border-cyan-300">
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-48 h-2.5 bg-gradient-to-r from-blue-500 via-cyan-300 to-blue-500 rounded-b-full shadow-[0_0_15px_#00E5FF]"></div>
+
+            <div class="flex justify-center items-center gap-4 mb-4 text-lg font-bold opacity-80">
+                <span class="text-emerald-500">△</span>
+                <span class="text-rose-500">○</span>
+                <span class="text-sky-500">✕</span>
+                <span class="text-pink-500">□</span>
+            </div>
+
+            <div class="w-32 h-32 mx-auto mb-3 astro-hover">
+                <svg viewBox="0 0 140 140" class="w-full h-full drop-shadow-[0_10px_15px_rgba(0,112,209,0.4)]" aria-hidden="true">
+                    <path d="M45 78 L25 120 L70 112 L115 120 L95 78 Z" fill="#0070D1" class="cape-anim"/>
+                    <path d="M48 80 L32 115 L70 108 L108 115 L92 80 Z" fill="#00A8FF" class="cape-anim"/>
+                    <rect x="48" y="74" width="44" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+                    <rect x="56" y="82" width="28" height="16" rx="8" fill="#0F172A"/>
+                    <circle cx="70" cy="90" r="4" fill="#00E5FF"/>
+                    <rect x="30" y="18" width="80" height="62" rx="30" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+                    <rect x="21" y="36" width="11" height="26" rx="5" fill="#0070D1"/>
+                    <rect x="108" y="36" width="11" height="26" rx="5" fill="#0070D1"/>
+                    <line x1="70" y1="18" x2="70" y2="7" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="70" cy="6" r="4.5" fill="#00E5FF"/>
+                    <rect x="38" y="28" width="64" height="42" rx="20" fill="#091326"/>
+                    <path d="M49 50 Q55 41 61 50" fill="none" stroke="#00E5FF" stroke-width="4.5" stroke-linecap="round"/>
+                    <path d="M79 50 Q85 41 91 50" fill="none" stroke="#00E5FF" stroke-width="4.5" stroke-linecap="round"/>
+                    <path d="M65 57 Q70 62 75 57" fill="none" stroke="#00E5FF" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+            </div>
+
+            <div class="inline-block px-3 py-1 rounded-full bg-blue-100 text-[#0070D1] font-bold text-xs tracking-wider uppercase mb-2 border border-blue-200">
+                ΝΕΑ ΕΙΣΕΡΧΟΜΕΝΗ ΜΕΤΑΔΟΣΗ 📡
+            </div>
+
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-2 leading-tight">
+                ΑΠΟΣΤΟΛΗ:<br>
+                <span class="text-[#0070D1]">ΓΕΝΕΘΛΙΑ ΒΑΣΙΛΗ!</span>
+            </h1>
+
+            <p class="text-slate-600 text-sm sm:text-base mb-6 font-medium">
+                Ο Βασίλης ανεβαίνει στο <strong class="text-[#0070D1]">Level 5</strong>! Πάτησε το κουμπί για να ενεργοποιήσεις τον ήχο και να ανοίξεις την κάψουλα!
+            </p>
+
+            <button id="btn-start-mission" class="btn-ps w-full py-4 px-6 rounded-2xl text-white font-game font-bold text-xl tracking-wide flex items-center justify-center gap-3 cursor-pointer">
+                <span>ΕΚΚΙΝΗΣΗ ΑΠΟΣΤΟΛΗΣ</span>
+                <span class="text-2xl">🚀</span>
+            </button>
+
+            <p class="text-[11px] text-slate-400 mt-3 flex items-center justify-center gap-1">
+                <span>🔊</span> Περιλαμβάνει μουσική & ηχητικά εφέ παιχνιδιού
+            </p>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         2. ΚΥΡΙΩΣ ΠΕΡΙΕΧΟΜΕΝΟ ΠΡΟΣΚΛΗΤΗΡΙΟΥ
+    ====================================================================== -->
+    <div id="main-app" class="relative z-10 max-w-xl mx-auto px-4 pt-4 pb-16 opacity-0 transition-opacity duration-700">
+
+        <!-- Πάνω Μπάρα Ελέγχου (HUD) -->
+        <header class="sticky top-3 z-30 flex items-center justify-between gap-2 bg-slate-900/85 backdrop-blur-md border-2 border-cyan-400/50 rounded-full px-4 py-2 shadow-[0_8px_25px_rgba(0,0,0,0.45)] mb-6">
+            <!-- Μετρητής Χρυσών Νομισμάτων -->
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-amber-500 to-yellow-300 flex items-center justify-center border-2 border-white shadow-[0_0_10px_#FFD700] font-extrabold text-amber-950 text-sm">
+                    ★
+                </div>
+                <div>
+                    <div class="text-[10px] text-cyan-300 font-bold uppercase tracking-wider leading-none">Νομίσματα</div>
+                    <div class="text-white font-game font-bold text-base leading-tight">
+                        <span id="coin-count" class="text-yellow-300">0</span> / 5
+                    </div>
+                </div>
+            </div>
+
+            <!-- Level Badge -->
+            <div class="hidden sm:flex items-center gap-1.5 bg-[#0070D1] px-3 py-1 rounded-full border border-cyan-300">
+                <span class="text-xs font-extrabold text-white tracking-wider">ΒΑΣΙΛΗΣ • LVL 5</span>
+            </div>
+
+            <!-- Κουμπιά Επεξεργασίας (μόνο με ?edit στο link) & Ήχου -->
+            <div class="flex items-center gap-2">
+                <button id="btn-toggle-edit" title="Επεξεργασία στοιχείων πρόσκλησης" class="hidden p-2 rounded-full bg-slate-800 hover:bg-slate-700 text-cyan-300 border border-slate-600 transition cursor-pointer text-xs font-bold flex items-center gap-1 px-3">
+                    <span>✏️</span>
+                    <span class="hidden sm:inline">Επεξεργασία</span>
+                </button>
+                <button id="btn-toggle-sound" aria-label="Ενεργοποίηση ή απενεργοποίηση ήχου" class="px-3 py-1.5 rounded-full bg-[#0070D1] hover:bg-blue-500 text-white border border-cyan-300 font-bold text-xs flex items-center gap-1.5 transition cursor-pointer shadow-[0_0_12px_rgba(0,229,255,0.4)]">
+                    <span id="sound-icon">🔊</span>
+                    <span id="sound-label">ON</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- ΚΕΝΤΡΙΚΗ ΚΑΡΤΑ ΗΡΩΑ -->
+        <section class="astro-card rounded-[2.2rem] p-6 sm:p-8 text-center relative overflow-visible mb-6">
+
+            <!-- ΝΟΜΙΣΜΑ #1 -->
+            <button data-coin="1" class="astro-coin coin-btn absolute -top-4 -left-2 sm:-left-4 w-12 h-12 rounded-full bg-gradient-to-b from-yellow-300 via-amber-400 to-amber-600 border-[3px] border-white flex items-center justify-center shadow-lg z-20" title="Πάτησε για συλλογή νομίσματος!" aria-label="Νόμισμα 1 από 5">
+                <span class="text-amber-950 font-game font-extrabold text-lg" aria-hidden="true">★</span>
+            </button>
+
+            <div class="inline-flex items-center gap-2 bg-gradient-to-r from-[#0070D1] to-[#00A8FF] text-white px-4 py-1.5 rounded-full font-game font-bold text-sm shadow-md border-2 border-white mb-3">
+                <span>🏆 LEVEL 5 UNLOCKED</span>
+            </div>
+
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                Ο <span class="text-[#0070D1] underline decoration-cyan-400 decoration-4 underline-offset-4">ΒΑΣΙΛΗΣ</span> ΓΙΝΕΤΑΙ <span class="text-amber-500">5</span>!
+            </h1>
+            <p class="text-slate-600 font-medium text-sm sm:text-base mt-2 max-w-md mx-auto">
+                Ετοιμάσου για την πιο απίθανη διαστημική περιπέτεια! Σε προσκαλούμε να γιορτάσουμε μαζί!
+            </p>
+
+            <!-- ΔΙΑΔΡΑΣΤΙΚΟΣ ASTRO BOT -->
+            <div class="relative my-4 flex flex-col items-center justify-center">
+                <div id="astro-speech" aria-live="polite" class="bg-slate-900 text-cyan-300 text-xs sm:text-sm font-bold px-4 py-1.5 rounded-2xl border border-cyan-400 shadow-md mb-2 transition-all duration-300">
+                    Πάτησέ με για διαστημικό άλμα! 🤖✨
+                </div>
+
+                <div id="astro-bot-character" role="button" tabindex="0" aria-label="Διαδραστικός Astro Bot" class="w-44 h-44 sm:w-52 sm:h-52 cursor-pointer astro-hover relative select-none">
+                    <svg viewBox="0 0 200 200" class="w-full h-full drop-shadow-[0_16px_20px_rgba(0,112,209,0.35)]" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFFFFF"/>
+                                <stop offset="70%" stop-color="#F1F5F9"/>
+                                <stop offset="100%" stop-color="#CBD5E1"/>
+                            </linearGradient>
+                            <linearGradient id="blueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#00A8FF"/>
+                                <stop offset="100%" stop-color="#0055B3"/>
+                            </linearGradient>
+                            <radialGradient id="visorGrad" cx="50%" cy="40%" r="60%">
+                                <stop offset="0%" stop-color="#1E293B"/>
+                                <stop offset="100%" stop-color="#060D1F"/>
+                            </radialGradient>
+                        </defs>
+
+                        <!-- Φλόγες Jetpack -->
+                        <g class="thruster-flame">
+                            <ellipse cx="80" cy="176" rx="8" ry="15" fill="#00E5FF" opacity="0.7"/>
+                            <ellipse cx="80" cy="173" rx="4" ry="9" fill="#FFFFFF"/>
+                            <ellipse cx="120" cy="176" rx="8" ry="15" fill="#00E5FF" opacity="0.7"/>
+                            <ellipse cx="120" cy="173" rx="4" ry="9" fill="#FFFFFF"/>
+                        </g>
+
+                        <!-- Μπλε Κάπα -->
+                        <g class="cape-anim">
+                            <path d="M62 108 L34 168 L100 156 L166 168 L138 108 Z" fill="#0055B3"/>
+                            <path d="M66 110 L42 162 L100 151 L158 162 L134 110 Z" fill="url(#blueGrad)"/>
+                            <path d="M46 155 L100 145 L154 155" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- Πόδια -->
+                        <rect x="70" y="146" width="18" height="24" rx="9" fill="url(#bodyGrad)" stroke="#94A3B8" stroke-width="2"/>
+                        <rect x="112" y="146" width="18" height="24" rx="9" fill="url(#bodyGrad)" stroke="#94A3B8" stroke-width="2"/>
+                        <path d="M68 164 Q79 160 90 164 L88 172 Q79 175 70 172 Z" fill="#0070D1"/>
+                        <path d="M110 164 Q121 160 132 164 L130 172 Q121 175 112 172 Z" fill="#0070D1"/>
+
+                        <!-- Αριστερό Χέρι -->
+                        <g id="astro-left-arm" style="transform-origin: 62px 115px; transition: transform 0.3s ease;">
+                            <rect x="36" y="106" width="28" height="16" rx="8" transform="rotate(-25 50 114)" fill="url(#bodyGrad)" stroke="#94A3B8" stroke-width="2"/>
+                            <circle cx="34" cy="121" r="9" fill="#FFFFFF" stroke="#0070D1" stroke-width="2.5"/>
+                        </g>
+
+                        <!-- Δεξί Χέρι -->
+                        <g id="astro-right-arm" style="transform-origin: 138px 115px; transition: transform 0.3s ease;">
+                            <rect x="136" y="96" width="28" height="16" rx="8" transform="rotate(-35 150 104)" fill="url(#bodyGrad)" stroke="#94A3B8" stroke-width="2"/>
+                            <circle cx="164" cy="93" r="9" fill="#FFFFFF" stroke="#0070D1" stroke-width="2.5"/>
+                        </g>
+
+                        <!-- Κορμός -->
+                        <rect x="66" y="102" width="68" height="52" rx="24" fill="url(#bodyGrad)" stroke="#94A3B8" stroke-width="2.5"/>
+                        <rect x="78" y="114" width="44" height="22" rx="11" fill="#0F172A"/>
+                        <circle cx="100" cy="125" r="5" fill="#00E5FF"/>
+                        <path d="M85 125 L91 125 M109 125 L115 125" stroke="#00E5FF" stroke-width="2.5" stroke-linecap="round"/>
+
+                        <!-- Κεφάλι / Κράνος -->
+                        <rect x="42" y="24" width="116" height="86" rx="42" fill="url(#bodyGrad)" stroke="#94A3B8" stroke-width="2.5"/>
+
+                        <!-- Ακουστικά -->
+                        <rect x="30" y="50" width="14" height="34" rx="7" fill="url(#blueGrad)" stroke="#FFFFFF" stroke-width="2"/>
+                        <rect x="156" y="50" width="14" height="34" rx="7" fill="url(#blueGrad)" stroke="#FFFFFF" stroke-width="2"/>
+
+                        <!-- Κεραία -->
+                        <line x1="100" y1="24" x2="100" y2="10" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+                        <circle cx="100" cy="8" r="6" fill="#00E5FF" stroke="#FFFFFF" stroke-width="1.5"/>
+
+                        <!-- Visor -->
+                        <rect x="53" y="37" width="94" height="60" rx="28" fill="url(#visorGrad)" stroke="#0070D1" stroke-width="2"/>
+                        <path d="M68 44 Q100 40 132 44" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="3" stroke-linecap="round"/>
+
+                        <!-- Μάτια (κανονικά) -->
+                        <g id="astro-face-normal" class="astro-eyes">
+                            <ellipse cx="78" cy="66" rx="10" ry="12" fill="#00E5FF"/>
+                            <circle cx="75" cy="62" r="3.5" fill="#FFFFFF"/>
+                            <ellipse cx="122" cy="66" rx="10" ry="12" fill="#00E5FF"/>
+                            <circle cx="119" cy="62" r="3.5" fill="#FFFFFF"/>
+                            <path d="M93 78 Q100 84 107 78" fill="none" stroke="#00E5FF" stroke-width="3" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- Χαρούμενα Μάτια -->
+                        <g id="astro-face-happy" class="hidden">
+                            <path d="M68 68 Q78 54 88 68" fill="none" stroke="#00E5FF" stroke-width="5.5" stroke-linecap="round"/>
+                            <path d="M112 68 Q122 54 132 68" fill="none" stroke="#00E5FF" stroke-width="5.5" stroke-linecap="round"/>
+                            <path d="M90 77 Q100 88 110 77 Z" fill="#00E5FF"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="bg-blue-50/90 border border-blue-200 rounded-2xl py-2.5 px-4 inline-flex items-center gap-2 text-xs sm:text-sm text-[#00439C] font-semibold">
+                <span aria-hidden="true">🪙</span>
+                <span id="quest-hint">Βρες και πάτησε τα <strong>5 χρυσά νομίσματα</strong> που κρύβονται στην πρόσκληση!</span>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             3. ΠΛΗΡΟΦΟΡΙΕΣ ΑΠΟΣΤΟΛΗΣ
+        ====================================================================== -->
+        <section class="astro-card rounded-[2.2rem] p-6 sm:p-8 relative mb-6">
+
+            <!-- ΝΟΜΙΣΜΑ #2 -->
+            <button data-coin="2" class="astro-coin coin-btn absolute -top-4 -right-2 sm:-right-3 w-12 h-12 rounded-full bg-gradient-to-b from-yellow-300 via-amber-400 to-amber-600 border-[3px] border-white flex items-center justify-center shadow-lg z-20" title="Πάτησε για συλλογή νομίσματος!" aria-label="Νόμισμα 2 από 5">
+                <span class="text-amber-950 font-game font-extrabold text-lg" aria-hidden="true">★</span>
+            </button>
+
+            <div class="flex items-center justify-between mb-5">
+                <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-xl bg-[#0070D1] text-white flex items-center justify-center text-base shadow" aria-hidden="true">🛸</span>
+                    <span>Στοιχεία Αποστολής</span>
+                </h2>
+            </div>
+
+            <div id="info-display" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                <div class="bg-white rounded-2xl p-4 border-2 border-slate-100 shadow-sm flex items-start gap-3.5 hover:border-cyan-300 transition">
+                    <div class="w-11 h-11 rounded-xl bg-blue-100 text-[#0070D1] flex items-center justify-center text-xl shrink-0" aria-hidden="true">📅</div>
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Ημερομηνία</div>
+                        <div id="disp-date" class="font-bold text-slate-800 text-base mt-0.5">Σάββατο, 19 Δεκεμβρίου</div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 border-2 border-slate-100 shadow-sm flex items-start gap-3.5 hover:border-cyan-300 transition">
+                    <div class="w-11 h-11 rounded-xl bg-cyan-100 text-cyan-700 flex items-center justify-center text-xl shrink-0" aria-hidden="true">⏰</div>
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Ώρα Εκκίνησης</div>
+                        <div id="disp-time" class="font-bold text-slate-800 text-base mt-0.5">11:30 π.μ.</div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 border-2 border-slate-100 shadow-sm flex items-start gap-3.5 sm:col-span-2 hover:border-cyan-300 transition relative">
+                    <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl shrink-0" aria-hidden="true">📍</div>
+                    <div class="flex-1 pr-12">
+                        <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Διαστημικός Σταθμός (Τοποθεσία)</div>
+                        <div id="disp-place" class="font-bold text-slate-800 text-base mt-0.5">InSquare Cafe</div>
+                        <div id="disp-address" class="hidden text-sm text-slate-500 mt-0.5"></div>
+                    </div>
+
+                    <!-- ΝΟΜΙΣΜΑ #3 -->
+                    <button data-coin="3" class="astro-coin coin-btn absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-gradient-to-b from-yellow-300 via-amber-400 to-amber-600 border-2 border-white flex items-center justify-center shadow-md" title="Πάτησε για συλλογή νομίσματος!" aria-label="Νόμισμα 3 από 5">
+                        <span class="text-amber-950 font-game font-extrabold text-sm" aria-hidden="true">★</span>
+                    </button>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 border-2 border-slate-100 shadow-sm flex items-start gap-3.5 sm:col-span-2 hover:border-cyan-300 transition">
+                    <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl shrink-0" aria-hidden="true">📞</div>
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Κέντρο Ελέγχου (Τηλ. Γονέων)</div>
+                        <div id="disp-phone" class="font-bold text-slate-800 text-base mt-0.5">6977812105 (Μαμά Βασίλη, Μαρία)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ΦΟΡΜΑ ΕΠΕΞΕΡΓΑΣΙΑΣ (ορατή μόνο με ?edit στο link) -->
+            <div id="info-edit-form" class="hidden mt-4 bg-slate-50 p-4 rounded-2xl border-2 border-dashed border-[#0070D1] space-y-3">
+                <div class="text-sm font-bold text-[#0070D1]">
+                    <span>✏️ Προσαρμογή στοιχείων πρόσκλησης:</span>
+                </div>
+                <div>
+                    <label for="edit-date" class="block text-xs font-bold text-slate-600 mb-1">Ημερομηνία</label>
+                    <input type="text" id="edit-date" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm font-medium focus:outline-none focus:border-[#0070D1]">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="edit-time" class="block text-xs font-bold text-slate-600 mb-1">Ώρα</label>
+                        <input type="text" id="edit-time" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm font-medium focus:outline-none focus:border-[#0070D1]">
+                    </div>
+                    <div>
+                        <label for="edit-phone" class="block text-xs font-bold text-slate-600 mb-1">Τηλέφωνο</label>
+                        <input type="text" id="edit-phone" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm font-medium focus:outline-none focus:border-[#0070D1]">
+                    </div>
+                </div>
+                <div>
+                    <label for="edit-place" class="block text-xs font-bold text-slate-600 mb-1">Όνομα Χώρου / Παιδότοπου</label>
+                    <input type="text" id="edit-place" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm font-medium focus:outline-none focus:border-[#0070D1]">
+                </div>
+                <div>
+                    <label for="edit-address" class="block text-xs font-bold text-slate-600 mb-1">Διεύθυνση</label>
+                    <input type="text" id="edit-address" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm font-medium focus:outline-none focus:border-[#0070D1]">
+                </div>
+                <div class="flex flex-wrap gap-2 pt-2">
+                    <button id="btn-save-edit" class="btn-ps flex-1 py-2.5 px-4 rounded-xl text-white font-bold text-sm cursor-pointer">
+                        💾 Αποθήκευση Αλλαγών
+                    </button>
+                    <button id="btn-copy-invite" class="bg-slate-800 hover:bg-slate-700 text-white py-2.5 px-4 rounded-xl font-bold text-sm cursor-pointer transition">
+                        📋 Αντιγραφή Κειμένου
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             4. RSVP ("ΘΑ ΕΡΘΕΙΣ ΣΤΗΝ ΑΠΟΣΤΟΛΗ;")
+        ====================================================================== -->
+        <section class="astro-card rounded-[2.2rem] p-6 sm:p-8 relative mb-6">
+
+            <!-- ΝΟΜΙΣΜΑ #4 -->
+            <button data-coin="4" class="astro-coin coin-btn absolute -bottom-4 left-6 w-11 h-11 rounded-full bg-gradient-to-b from-yellow-300 via-amber-400 to-amber-600 border-[3px] border-white flex items-center justify-center shadow-lg z-20" title="Πάτησε για συλλογή νομίσματος!" aria-label="Νόμισμα 4 από 5">
+                <span class="text-amber-950 font-game font-extrabold text-base" aria-hidden="true">★</span>
+            </button>
+
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 flex items-center gap-2 mb-2">
+                <span class="w-8 h-8 rounded-xl bg-amber-400 text-amber-950 flex items-center justify-center text-base shadow" aria-hidden="true">🎮</span>
+                <span>Θα έρθεις στην Αποστολή;</span>
+            </h2>
+            <p class="text-slate-500 text-sm mb-5">Επιβεβαίωσε τη συμμετοχή σου για να ετοιμάσουμε τον εξοπλισμό σου!</p>
+
+            <form id="rsvp-form" class="space-y-4">
+                <div class="grid grid-cols-2 gap-3">
+                    <button type="button" id="choice-yes" aria-pressed="true" class="rsvp-choice p-3.5 rounded-2xl border-2 border-[#0070D1] bg-blue-50 text-[#0070D1] font-bold text-sm sm:text-base flex flex-col items-center justify-center gap-1 transition cursor-pointer shadow-sm">
+                        <span class="text-2xl" aria-hidden="true">🚀</span>
+                        <span>Ναι, έρχομαι!</span>
+                    </button>
+                    <button type="button" id="choice-no" aria-pressed="false" class="rsvp-choice p-3.5 rounded-2xl border-2 border-slate-200 bg-white text-slate-600 font-bold text-sm sm:text-base flex flex-col items-center justify-center gap-1 transition cursor-pointer hover:border-slate-300">
+                        <span class="text-2xl" aria-hidden="true">🛸</span>
+                        <span>Δεν μπορώ</span>
+                    </button>
+                </div>
+
+                <div id="guests-count-wrapper">
+                    <label for="guests-count" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Πλήθος Ατόμων (Παιδιά & Συνοδοί)</label>
+                    <select id="guests-count" class="w-full px-4 py-3 rounded-2xl bg-white border-2 border-slate-200 text-slate-800 font-bold focus:outline-none focus:border-[#0070D1] transition">
+                        <option value="1 παιδί + 1 συνοδός">1 παιδί + 1 συνοδός (2 άτομα)</option>
+                        <option value="1 παιδί + 2 συνοδοί">1 παιδί + 2 συνοδοί (3 άτομα)</option>
+                        <option value="2 παιδιά + 1 συνοδός">2 παιδιά + 1 συνοδός (3 άτομα)</option>
+                        <option value="2 παιδιά + 2 συνοδοί">2 παιδιά + 2 συνοδοί (4 άτομα)</option>
+                        <option value="Μόνο 1 άτομο">1 άτομο</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-ps w-full py-4 px-6 rounded-2xl text-white font-game font-bold text-lg tracking-wide flex items-center justify-center gap-2 cursor-pointer mt-2">
+                    <span>ΑΠΟΣΤΟΛΗ ΑΠΑΝΤΗΣΗΣ</span>
+                    <span aria-hidden="true">✨</span>
+                </button>
+            </form>
+
+            <!-- Μήνυμα Επιτυχίας RSVP -->
+            <div id="rsvp-success" class="hidden text-center py-4 space-y-3" role="status">
+                <div class="w-16 h-16 mx-auto rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl border-2 border-emerald-300 shadow" aria-hidden="true">
+                    🎉
+                </div>
+                <h3 id="rsvp-success-title" class="text-xl font-extrabold text-slate-900">Η αποστολή καταχωρήθηκε!</h3>
+                <p id="rsvp-success-msg" class="text-sm text-slate-600 font-medium"></p>
+
+                <div class="pt-2 flex flex-col sm:flex-row gap-2 justify-center">
+                    <button id="btn-reset-rsvp" class="py-2.5 px-4 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-xs cursor-pointer transition">
+                        Αλλαγή απάντησης
+                    </button>
+                </div>
+
+            <div class="mt-5 pt-5 border-t border-slate-200 text-center space-y-2">
+                <p class="text-sm font-bold text-slate-700">Θέλεις να απαντήσεις στη μαμά;</p>
+                <button type="button" id="btn-share-rsvp" class="btn-gold py-3 px-5 rounded-xl font-bold text-sm inline-flex items-center justify-center gap-2 cursor-pointer">
+                    <span aria-hidden="true">📲</span>
+                    <span>Αποστολή απάντησης στη μαμά (Viber)</span>
+                </button>
+                <p class="text-xs text-slate-600 font-medium">Διάλεξε «Ναι» ή «Δεν μπορώ» και τον αριθμό ατόμων, και μετά πάτα το κουμπί.</p>
+                <p class="text-xs text-slate-500">
+                    Αν δεν ανοίγει το Viber, κάλεσε στο <a href="tel:+306977812105" class="font-bold text-[#0070D1] underline">697 781 2105</a>.
+                </p>
+            </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             5. FOOTER & ΤΕΛΕΥΤΑΙΟ ΝΟΜΙΣΜΑ (#5)
+        ====================================================================== -->
+        <footer class="text-center text-cyan-200/80 text-xs font-medium relative pt-4 pb-8">
+            <div class="flex justify-center mb-4">
+                <button data-coin="5" class="astro-coin coin-btn w-12 h-12 rounded-full bg-gradient-to-b from-yellow-300 via-amber-400 to-amber-600 border-[3px] border-white flex items-center justify-center shadow-[0_0_20px_rgba(255,215,0,0.7)]" title="Πάτησε για συλλογή του 5ου νομίσματος!" aria-label="Νόμισμα 5 από 5">
+                    <span class="text-amber-950 font-game font-extrabold text-lg" aria-hidden="true">★</span>
+                </button>
+            </div>
+
+            <div class="flex justify-center gap-3 text-base mb-2 opacity-75" aria-hidden="true">
+                <span class="text-emerald-400">△</span>
+                <span class="text-rose-400">○</span>
+                <span class="text-sky-400">✕</span>
+                <span class="text-pink-400">□</span>
+            </div>
+            <p>ASTRO BOT BIRTHDAY EDITION • ΒΑΣΙΛΗΣ LEVEL 5</p>
+        </footer>
+    </div>
+
+    <!-- =====================================================================
+         6. REWARD MODAL (όταν μαζευτούν και τα 5 νομίσματα)
+    ====================================================================== -->
+    <div id="reward-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md">
+        <div class="astro-card max-w-sm w-full rounded-[2.5rem] p-7 text-center border-4 border-yellow-400 relative transform scale-95 transition-transform duration-300" id="reward-card" role="dialog" aria-modal="true" aria-labelledby="reward-title">
+            <div class="w-20 h-20 mx-auto -mt-14 mb-3 rounded-full bg-gradient-to-tr from-amber-500 via-yellow-300 to-yellow-100 border-4 border-white shadow-[0_0_30px_#FFD700] flex items-center justify-center text-4xl" aria-hidden="true">
+                🏆
+            </div>
+            <div class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 font-extrabold text-xs uppercase tracking-wider mb-2">
+                5 / 5 ΝΟΜΙΣΜΑΤΑ ΣΥΛΛΕΧΘΗΚΑΝ!
+            </div>
+            <h2 id="reward-title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-2">
+                LEVEL 5<br><span class="text-[#0070D1]">COMPLETE!</span>
+            </h2>
+            <p class="text-slate-600 text-sm font-medium mb-5">
+                Μπράβο διαστημικέ εξερευνητή! Ξεκλείδωσες το <strong>Χρυσό Τρόπαιο του Βασίλη</strong>! Σε περιμένουμε στο πάρτι για ακόμα περισσότερη δράση!
+            </p>
+            <button id="btn-close-reward" class="btn-gold w-full py-3.5 px-6 rounded-2xl font-game font-extrabold text-lg cursor-pointer">
+                ΤΕΛΕΙΑ! ΠΑΜΕ ΠΑΡΤΙ 🚀
+            </button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         7. TOAST MESSAGE
+    ====================================================================== -->
+    <div id="toast-box" role="status" aria-live="polite" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white border-2 border-cyan-400 px-5 py-3 rounded-2xl shadow-2xl font-bold text-sm flex items-center gap-2 opacity-0 pointer-events-none transition-all duration-300">
+        <span id="toast-icon" aria-hidden="true">✨</span>
+        <span id="toast-text">Μήνυμα</span>
+    </div>
+
+    <!-- =====================================================================
+         JAVASCRIPT
+    ====================================================================== -->
+    <script>
+        // Η σελίδα ξεκινά πάντα από την αρχή, χωρίς να θυμάται τη θέση από προηγούμενη επίσκεψη
+        if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+        window.scrollTo(0, 0);
+
+        /**
+         * 1. WEB AUDIO SYNTHESIZER (χωρίς εξωτερικά αρχεία ήχου)
+         */
+        class AstroAudioEngine {
+            constructor() {
+                this.ctx = null;
+                this.isMuted = false;
+                this.isPlayingMusic = false;
+                this.musicTimer = null;
+                this.step = 0;
+
+                this.melodyNotes = [
+                    523.25, 0, 659.25, 783.99, 1046.50, 0, 783.99, 659.25,
+                    587.33, 0, 739.99, 880.00, 1174.66, 0, 880.00, 739.99,
+                    659.25, 783.99, 1046.50, 1174.66, 1318.51, 0, 1046.50, 783.99,
+                    880.00, 783.99, 659.25, 587.33, 523.25, 0, 0, 0
+                ];
+                this.bassNotes = [
+                    130.81, 130.81, 196.00, 196.00, 130.81, 130.81, 196.00, 196.00,
+                    146.83, 146.83, 220.00, 220.00, 146.83, 146.83, 220.00, 220.00,
+                    164.81, 164.81, 246.94, 246.94, 164.81, 164.81, 246.94, 246.94,
+                    174.61, 174.61, 196.00, 196.00, 130.81, 196.00, 261.63, 0
+                ];
+            }
+
+            init() {
+                if (!this.ctx) {
+                    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                    if (!AudioCtx) return;
+                    this.ctx = new AudioCtx();
+                }
+                if (this.ctx.state === 'suspended') {
+                    this.ctx.resume();
+                }
+            }
+
+            startMusic() {
+                this.init();
+                if (this.isPlayingMusic) return;
+                this.isPlayingMusic = true;
+                this.step = 0;
+
+                this.musicTimer = setInterval(() => {
+                    if (this.isMuted || !this.ctx || this.ctx.state !== 'running') return;
+
+                    const mFreq = this.melodyNotes[this.step % this.melodyNotes.length];
+                    const bFreq = this.bassNotes[this.step % this.bassNotes.length];
+
+                    if (mFreq > 0) this.playSynthTone(mFreq, 'triangle', 0.14, 0.045);
+                    if (bFreq > 0) this.playSynthTone(bFreq, 'sine', 0.16, 0.055);
+
+                    this.step++;
+                }, 175);
+            }
+
+            toggleMute() {
+                this.isMuted = !this.isMuted;
+                if (!this.isMuted && this.ctx && this.ctx.state === 'suspended') {
+                    this.ctx.resume();
+                }
+                return this.isMuted;
+            }
+
+            playSynthTone(freq, type = 'sine', duration = 0.15, volume = 0.1, slideTo = null) {
+                if (this.isMuted) return;
+                this.init();
+                if (!this.ctx) return;
+
+                const now = this.ctx.currentTime;
+                const osc = this.ctx.createOscillator();
+                const gain = this.ctx.createGain();
+
+                osc.type = type;
+                osc.frequency.setValueAtTime(freq, now);
+                if (slideTo) {
+                    osc.frequency.exponentialRampToValueAtTime(slideTo, now + duration);
+                }
+
+                gain.gain.setValueAtTime(0.001, now);
+                gain.gain.linearRampToValueAtTime(volume, now + 0.015);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+                osc.connect(gain);
+                gain.connect(this.ctx.destination);
+
+                osc.start(now);
+                osc.stop(now + duration + 0.02);
+            }
+
+            playCoin() {
+                this.playSynthTone(987.77, 'sine', 0.12, 0.16);
+                setTimeout(() => this.playSynthTone(1318.51, 'sine', 0.35, 0.18), 75);
+            }
+
+            playAstroVoice() {
+                const pitches = [
+                    [520, 880, 660, 1180],
+                    [600, 950, 1250, 900],
+                    [480, 760, 1050, 1320]
+                ];
+                const seq = pitches[Math.floor(Math.random() * pitches.length)];
+                seq.forEach((f, idx) => {
+                    setTimeout(() => this.playSynthTone(f, 'sine', 0.09, 0.14, f * 1.15), idx * 55);
+                });
+            }
+
+            playConfirm() {
+                const notes = [523.25, 659.25, 783.99, 1046.50];
+                notes.forEach((n, i) => {
+                    setTimeout(() => this.playSynthTone(n, 'triangle', 0.22, 0.15), i * 65);
+                });
+            }
+
+            playFanfare() {
+                const fanfare = [
+                    { f: 523.25, d: 0.15, t: 0 },
+                    { f: 659.25, d: 0.15, t: 120 },
+                    { f: 783.99, d: 0.15, t: 240 },
+                    { f: 1046.50, d: 0.30, t: 360 },
+                    { f: 880.00, d: 0.15, t: 560 },
+                    { f: 1046.50, d: 0.55, t: 700 }
+                ];
+                fanfare.forEach(item => {
+                    setTimeout(() => {
+                        this.playSynthTone(item.f, 'triangle', item.d, 0.2);
+                        this.playSynthTone(item.f * 1.5, 'sine', item.d, 0.08);
+                    }, item.t);
+                });
+            }
+        }
+
+        const audio = new AstroAudioEngine();
+
+
+        /**
+         * 2. PARTICLES & CONFETTI (Canvas)
+         */
+        const canvas = document.getElementById('fx-canvas');
+        const fxCtx = canvas.getContext('2d');
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        function spawnBurst(x, y, count = 28, colors = ['#00E5FF', '#0070D1', '#FFD700', '#FFFFFF', '#FF4D8D']) {
+            const shapes = ['circle', 'star', 'triangle', 'square'];
+            for (let i = 0; i < count; i++) {
+                const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.5;
+                const speed = 3 + Math.random() * 7;
+                particles.push({
+                    x,
+                    y,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed - 2,
+                    size: 5 + Math.random() * 6,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    shape: shapes[Math.floor(Math.random() * shapes.length)],
+                    alpha: 1,
+                    rotation: Math.random() * Math.PI * 2,
+                    rotSpeed: (Math.random() - 0.5) * 0.2
+                });
+            }
+        }
+
+        function animateParticles() {
+            fxCtx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = particles.length - 1; i >= 0; i--) {
+                const p = particles[i];
+                p.x += p.vx;
+                p.y += p.vy;
+                p.vy += 0.18;
+                p.alpha -= 0.016;
+                p.rotation += p.rotSpeed;
+
+                if (p.alpha <= 0) {
+                    particles.splice(i, 1);
+                    continue;
+                }
+
+                fxCtx.save();
+                fxCtx.globalAlpha = p.alpha;
+                fxCtx.translate(p.x, p.y);
+                fxCtx.rotate(p.rotation);
+                fxCtx.fillStyle = p.color;
+                fxCtx.strokeStyle = p.color;
+                fxCtx.lineWidth = 2;
+
+                if (p.shape === 'circle') {
+                    fxCtx.beginPath();
+                    fxCtx.arc(0, 0, p.size / 2, 0, Math.PI * 2);
+                    fxCtx.fill();
+                } else if (p.shape === 'square') {
+                    fxCtx.strokeRect(-p.size / 2, -p.size / 2, p.size, p.size);
+                } else if (p.shape === 'triangle') {
+                    fxCtx.beginPath();
+                    fxCtx.moveTo(0, -p.size / 1.5);
+                    fxCtx.lineTo(p.size / 1.5, p.size / 1.5);
+                    fxCtx.lineTo(-p.size / 1.5, p.size / 1.5);
+                    fxCtx.closePath();
+                    fxCtx.stroke();
+                } else {
+                    fxCtx.fillRect(-p.size / 2, -1.5, p.size, 3);
+                    fxCtx.fillRect(-1.5, -p.size / 2, 3, p.size);
+                }
+                fxCtx.restore();
+            }
+            requestAnimationFrame(animateParticles);
+        }
+
+        /**
+         * 3. ΦΟΝΤΟ ΜΕ ΑΙΩΡΟΥΜΕΝΑ ΣΥΜΒΟΛΑ
+         */
+        function initSpaceBackground() {
+            const container = document.getElementById('space-bg');
+            const symbols = [
+                { char: '△', color: '#34D399' },
+                { char: '○', color: '#FB7185' },
+                { char: '✕', color: '#38BDF8' },
+                { char: '□', color: '#F472B6' },
+                { char: '✦', color: '#FDE047' }
+            ];
+
+            for (let i = 0; i < 22; i++) {
+                const el = document.createElement('div');
+                const item = symbols[i % symbols.length];
+                el.className = 'bg-symbol font-bold select-none';
+                el.textContent = item.char;
+                el.style.color = item.color;
+                el.style.left = `${Math.random() * 96}%`;
+                el.style.fontSize = `${14 + Math.random() * 18}px`;
+                el.style.animationDuration = `${12 + Math.random() * 16}s`;
+                el.style.animationDelay = `-${Math.random() * 20}s`;
+                container.appendChild(el);
+            }
+        }
+
+        /**
+         * 4. TOAST
+         */
+        let toastTimeout;
+        function showToast(msg, icon = '✨') {
+            const toast = document.getElementById('toast-box');
+            document.getElementById('toast-text').textContent = msg;
+            document.getElementById('toast-icon').textContent = icon;
+            toast.classList.remove('opacity-0', 'translate-y-3');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-3');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }, 2800);
+        }
+
+        /**
+         * 5. ΑΝΤΙΓΡΑΦΗ ΣΤΟ ΠΡΟΧΕΙΡΟ
+         */
+        function copyTextToClipboard(text) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.setAttribute('readonly', '');
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            let ok = false;
+            try {
+                ok = document.execCommand('copy');
+            } catch (err) {
+                ok = false;
+            }
+            document.body.removeChild(textarea);
+
+            if (ok) {
+                showToast('Αντιγράφηκε! Έτοιμο για επικόλληση σε Viber/WhatsApp', '📋');
+            } else {
+                showToast('Δεν ήταν δυνατή η αντιγραφή. Δοκίμασε ξανά.', '⚠️');
+            }
+        }
+
+        /**
+         * 6. ΚΥΡΙΑ ΛΟΓΙΚΗ
+         */
+        window.addEventListener('load', function () {
+            initSpaceBackground();
+            animateParticles();
+
+            const startScreen = document.getElementById('start-screen');
+            const mainApp = document.getElementById('main-app');
+            const btnStartMission = document.getElementById('btn-start-mission');
+            const btnToggleSound = document.getElementById('btn-toggle-sound');
+            const soundIcon = document.getElementById('sound-icon');
+            const soundLabel = document.getElementById('sound-label');
+
+            // Α. Εκκίνηση
+            btnStartMission.addEventListener('click', () => {
+                audio.playConfirm();
+                audio.startMusic();
+
+                const rect = btnStartMission.getBoundingClientRect();
+                spawnBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 45);
+
+                startScreen.classList.add('opacity-0', 'scale-105', 'pointer-events-none');
+                mainApp.classList.remove('opacity-0');
+                setTimeout(() => {
+                    startScreen.style.display = 'none';
+                }, 700);
+            });
+
+            // Β. Ήχος ON/OFF
+            btnToggleSound.addEventListener('click', () => {
+                const muted = audio.toggleMute();
+                soundIcon.textContent = muted ? '🔇' : '🔊';
+                soundLabel.textContent = muted ? 'OFF' : 'ON';
+                btnToggleSound.setAttribute('aria-pressed', String(!muted));
+                if (!muted) audio.playSynthTone(880, 'sine', 0.1, 0.1);
+            });
+
+            // Γ. Astro Bot
+            const astroChar = document.getElementById('astro-bot-character');
+            const astroSpeech = document.getElementById('astro-speech');
+            const faceNormal = document.getElementById('astro-face-normal');
+            const faceHappy = document.getElementById('astro-face-happy');
+            const rightArm = document.getElementById('astro-right-arm');
+            const leftArm = document.getElementById('astro-left-arm');
+
+            const astroPhrases = [
+                "Μπιπ-μπουπ! Χρόνια πολλά Βασίλη! 🎂",
+                "Έτοιμος για το Level 5; 🚀",
+                "Βρες και τα 5 χρυσά νομίσματα! 🪙",
+                "Γιούπιιι! Θα περάσουμε τέλεια! ⭐",
+                "DualSense έτοιμο για απογείωση! 🎮"
+            ];
+            let phraseIdx = 0;
+            let resetTimer = null;
+
+            function triggerAstroReaction() {
+                audio.playAstroVoice();
+
+                astroChar.classList.remove('astro-jump-anim');
+                void astroChar.offsetWidth;
+                astroChar.classList.add('astro-jump-anim');
+
+                faceNormal.classList.add('hidden');
+                faceHappy.classList.remove('hidden');
+                rightArm.style.transform = 'rotate(-35deg)';
+                leftArm.style.transform = 'rotate(35deg)';
+
+                astroSpeech.textContent = astroPhrases[phraseIdx % astroPhrases.length];
+                phraseIdx++;
+
+                const rect = astroChar.getBoundingClientRect();
+                spawnBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 22, ['#00E5FF', '#FFD700', '#FFFFFF']);
+
+                clearTimeout(resetTimer);
+                resetTimer = setTimeout(() => {
+                    faceHappy.classList.add('hidden');
+                    faceNormal.classList.remove('hidden');
+                    rightArm.style.transform = 'rotate(0deg)';
+                    leftArm.style.transform = 'rotate(0deg)';
+                }, 900);
+            }
+
+            astroChar.addEventListener('click', triggerAstroReaction);
+            astroChar.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    triggerAstroReaction();
+                }
+            });
+
+            // Δ. Νομίσματα
+            let collectedCoins = 0;
+            const totalCoins = 5;
+            const coinCountEl = document.getElementById('coin-count');
+            const questHintEl = document.getElementById('quest-hint');
+            const rewardModal = document.getElementById('reward-modal');
+            const rewardCard = document.getElementById('reward-card');
+
+            function showReward() {
+                audio.playFanfare();
+                spawnBurst(window.innerWidth / 2, window.innerHeight / 2, 70, ['#FFD700', '#00E5FF', '#0070D1', '#FFFFFF']);
+                rewardModal.classList.remove('hidden');
+                rewardModal.classList.add('flex');
+                setTimeout(() => {
+                    rewardCard.classList.remove('scale-95');
+                    rewardCard.classList.add('scale-100');
+                }, 30);
+            }
+
+            document.querySelectorAll('.coin-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    if (btn.classList.contains('coin-collected')) return;
+
+                    btn.classList.add('coin-collected');
+                    btn.disabled = true;
+                    collectedCoins++;
+                    coinCountEl.textContent = collectedCoins;
+
+                    audio.playCoin();
+                    const rect = btn.getBoundingClientRect();
+                    spawnBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 24, ['#FFD700', '#FFFBEB', '#00E5FF']);
+
+                    if (collectedCoins < totalCoins) {
+                        const rem = totalCoins - collectedCoins;
+                        questHintEl.innerHTML = `Τέλεια! Απομένουν ακόμα <strong>${rem}</strong> ${rem === 1 ? 'νόμισμα' : 'νομίσματα'}!`;
+                    } else {
+                        questHintEl.innerHTML = `🏆 <strong>Συγχαρητήρια!</strong> Βρήκες και τα 5 νομίσματα!`;
+                        setTimeout(showReward, 450);
+                    }
+                });
+            });
+
+            document.getElementById('btn-close-reward').addEventListener('click', () => {
+                audio.playConfirm();
+                rewardModal.classList.add('hidden');
+                rewardModal.classList.remove('flex');
+            });
+
+            // Ε. Επεξεργασία στοιχείων (ΜΟΝΟ με ?edit στο link - για τον γονέα)
+            const isEditMode = new URLSearchParams(window.location.search).has('edit');
+            const btnToggleEdit = document.getElementById('btn-toggle-edit');
+            const editForm = document.getElementById('info-edit-form');
+            const btnSaveEdit = document.getElementById('btn-save-edit');
+            const btnCopyInvite = document.getElementById('btn-copy-invite');
+
+            const dispDate = document.getElementById('disp-date');
+            const dispTime = document.getElementById('disp-time');
+            const dispPlace = document.getElementById('disp-place');
+            const dispAddress = document.getElementById('disp-address');
+            const dispPhone = document.getElementById('disp-phone');
+
+            const editDate = document.getElementById('edit-date');
+            const editTime = document.getElementById('edit-time');
+            const editPlace = document.getElementById('edit-place');
+            const editAddress = document.getElementById('edit-address');
+            const editPhone = document.getElementById('edit-phone');
+
+            if (isEditMode) {
+                btnToggleEdit.classList.remove('hidden');
+                btnToggleEdit.classList.add('flex');
+                try {
+                    const saved = JSON.parse(localStorage.getItem('vasilis_astro_invite'));
+                    if (saved) {
+                        if (saved.date) dispDate.textContent = saved.date;
+                        if (saved.time) dispTime.textContent = saved.time;
+                        if (saved.place) dispPlace.textContent = saved.place;
+                        if (saved.address) dispAddress.textContent = saved.address;
+                        if (saved.phone) dispPhone.textContent = saved.phone;
+                    }
+                } catch (err) {}
+            }
+
+            btnToggleEdit.addEventListener('click', () => {
+                audio.playSynthTone(750, 'sine', 0.1, 0.1);
+                if (editForm.classList.contains('hidden')) {
+                    editDate.value = dispDate.textContent;
+                    editTime.value = dispTime.textContent;
+                    editPlace.value = dispPlace.textContent;
+                    editAddress.value = dispAddress.textContent;
+                    editPhone.value = dispPhone.textContent;
+                    editForm.classList.remove('hidden');
+                } else {
+                    editForm.classList.add('hidden');
+                }
+            });
+
+            btnSaveEdit.addEventListener('click', () => {
+                audio.playConfirm();
+                dispDate.textContent = editDate.value.trim() || dispDate.textContent;
+                dispTime.textContent = editTime.value.trim() || dispTime.textContent;
+                dispPlace.textContent = editPlace.value.trim() || dispPlace.textContent;
+                dispAddress.textContent = editAddress.value.trim() || dispAddress.textContent;
+                dispPhone.textContent = editPhone.value.trim() || dispPhone.textContent;
+
+                try {
+                    localStorage.setItem('vasilis_astro_invite', JSON.stringify({
+                        date: dispDate.textContent,
+                        time: dispTime.textContent,
+                        place: dispPlace.textContent,
+                        address: dispAddress.textContent,
+                        phone: dispPhone.textContent
+                    }));
+                } catch (err) {}
+
+                editForm.classList.add('hidden');
+                showToast('Τα στοιχεία ενημερώθηκαν στη συσκευή σου. Για τους καλεσμένους, άλλαξέ τα μέσα στο αρχείο HTML.', '💾');
+            });
+
+            btnCopyInvite.addEventListener('click', () => {
+                audio.playCoin();
+                const inviteText = `🚀 ΑΠΟΣΤΟΛΗ: ΓΕΝΕΘΛΙΑ ΒΑΣΙΛΗ - LEVEL 5! 🤖\n` +
+                    `Σε προσκαλούμε στο διαστημικό πάρτι του Βασίλη!\n` +
+                    `📅 Ημερομηνία: ${dispDate.textContent}\n` +
+                    `⏰ Ώρα: ${dispTime.textContent}\n` +
+                    `📍 Τοποθεσία: ${dispPlace.textContent}\n` +
+                    `📞 Τηλ.: ${dispPhone.textContent}`;
+                copyTextToClipboard(inviteText);
+            });
+
+            // ΣΤ. RSVP
+            let attending = true;
+            const choiceYes = document.getElementById('choice-yes');
+            const choiceNo = document.getElementById('choice-no');
+            const guestsCountWrapper = document.getElementById('guests-count-wrapper');
+            const rsvpForm = document.getElementById('rsvp-form');
+            const rsvpSuccess = document.getElementById('rsvp-success');
+            const rsvpSuccessTitle = document.getElementById('rsvp-success-title');
+            const rsvpSuccessMsg = document.getElementById('rsvp-success-msg');
+            const CLS_ON = 'rsvp-choice p-3.5 rounded-2xl border-2 border-[#0070D1] bg-blue-50 text-[#0070D1] font-bold text-sm sm:text-base flex flex-col items-center justify-center gap-1 transition cursor-pointer shadow-sm';
+            const CLS_OFF = 'rsvp-choice p-3.5 rounded-2xl border-2 border-slate-200 bg-white text-slate-600 font-bold text-sm sm:text-base flex flex-col items-center justify-center gap-1 transition cursor-pointer hover:border-slate-300';
+            const CLS_NO = 'rsvp-choice p-3.5 rounded-2xl border-2 border-rose-500 bg-rose-50 text-rose-600 font-bold text-sm sm:text-base flex flex-col items-center justify-center gap-1 transition cursor-pointer shadow-sm';
+            let lastRsvpSummary = '';
+
+
+            choiceYes.addEventListener('click', () => {
+                attending = true;
+                audio.playSynthTone(880, 'sine', 0.1, 0.1);
+                choiceYes.className = CLS_ON;
+                choiceNo.className = CLS_OFF;
+                choiceYes.setAttribute('aria-pressed', 'true');
+                choiceNo.setAttribute('aria-pressed', 'false');
+                guestsCountWrapper.classList.remove('hidden');
+            });
+
+            choiceNo.addEventListener('click', () => {
+                attending = false;
+                audio.playSynthTone(440, 'sine', 0.12, 0.1);
+                choiceNo.className = CLS_NO;
+                choiceYes.className = CLS_OFF;
+                choiceNo.setAttribute('aria-pressed', 'true');
+                choiceYes.setAttribute('aria-pressed', 'false');
+                guestsCountWrapper.classList.add('hidden');
+            });
+
+            rsvpForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const count = document.getElementById('guests-count').value;
+
+                audio.playConfirm();
+                const rect = rsvpForm.getBoundingClientRect();
+                spawnBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 40);
+
+                rsvpForm.classList.add('hidden');
+                rsvpSuccess.classList.remove('hidden');
+
+                if (attending) {
+                    rsvpSuccessTitle.textContent = `Τέλεια! 🚀`;
+                    rsvpSuccessMsg.textContent = `Η συμμετοχή σου (${count}) καταχωρήθηκε! Ο Βασίλης και ο Astro Bot ανυπομονούν να σε δουν!`;
+                    lastRsvpSummary = `🚀 Απάντηση για τα γενέθλια του Βασίλη (Level 5):\nΠαρουσία: ΝΑΙ, θα έρθουμε! 🎉\nΆτομα: ${count}`;
+                } else {
+                    rsvpSuccessTitle.textContent = `Ευχαριστούμε! 💙`;
+                    rsvpSuccessMsg.textContent = `Θα μας λείψεις από την αποστολή, αλλά θα τα πούμε σύντομα!`;
+                    lastRsvpSummary = `🛸 Απάντηση για τα γενέθλια του Βασίλη (Level 5):\nΠαρουσία: Δυστυχώς δεν θα μπορέσουμε αυτή τη φορά.`;
+                }
+            });
+
+            // Viber: ανοίγει τη λίστα κοινοποίησης με έτοιμη την απάντηση· επιλέγεις τη μαμά και στέλνεις
+            document.getElementById('btn-share-rsvp').addEventListener('click', (e) => {
+                e.preventDefault();
+                const count = document.getElementById('guests-count').value;
+                const text = attending
+                    ? `🚀 Γενέθλια Βασίλη (Level 5): ΝΑΙ, έρχομαι! Άτομα: ${count}`
+                    : `🛸 Γενέθλια Βασίλη (Level 5): Δυστυχώς δεν μπορούμε.`;
+                window.location.href = 'viber://forward?text=' + encodeURIComponent(text);
+            });
+
+            document.getElementById('btn-reset-rsvp').addEventListener('click', () => {
+                rsvpSuccess.classList.add('hidden');
+                rsvpForm.classList.remove('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
