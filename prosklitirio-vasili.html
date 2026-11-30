@@ -555,10 +555,13 @@
                 <p id="rsvp-success-msg" class="text-sm text-slate-600 font-medium"></p>
 
                 <div class="pt-2 flex flex-col sm:flex-row gap-2 justify-center">
-                    <button id="btn-share-rsvp" class="btn-gold py-3 px-5 rounded-xl font-bold text-sm flex items-center justify-center gap-2 cursor-pointer">
+                    <a id="btn-share-rsvp" href="viber://chat?number=%2B306977812105" class="btn-gold py-3 px-5 rounded-xl font-bold text-sm flex items-center justify-center gap-2 cursor-pointer no-underline">
                         <span aria-hidden="true">📲</span>
                         <span>Άνοιγμα Viber για απάντηση</span>
-                    </button>
+                    </a>
+                    <p class="text-xs text-slate-500">
+                        Αν δεν ανοίγει το Viber, στείλε μήνυμα ή κάλεσε στο <a href="tel:+306977812105" class="font-bold text-[#0070D1] underline">697 781 2105</a>.
+                    </p>
                     <button id="btn-reset-rsvp" class="py-2.5 px-4 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-xs cursor-pointer transition">
                         Αλλαγή απάντησης
                     </button>
@@ -1179,12 +1182,6 @@
                     rsvpSuccessMsg.textContent = `Θα μας λείψεις από την αποστολή, αλλά θα τα πούμε σύντομα!`;
                     lastRsvpSummary = `🛸 Απάντηση για τα γενέθλια του Βασίλη (Level 5):\nΠαρουσία: Δυστυχώς δεν θα μπορέσουμε αυτή τη φορά.`;
                 }
-            });
-
-            document.getElementById('btn-share-rsvp').addEventListener('click', () => {
-                audio.playCoin();
-                // Ανοίγει απευθείας τη συνομιλία Viber με τον γονέα
-                window.location.href = 'viber://chat?number=%2B306977812105';
             });
 
             document.getElementById('btn-reset-rsvp').addEventListener('click', () => {
