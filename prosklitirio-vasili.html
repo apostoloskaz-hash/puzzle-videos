@@ -634,6 +634,10 @@
          JAVASCRIPT
     ====================================================================== -->
     <script>
+        // Η σελίδα ξεκινά πάντα από την αρχή, χωρίς να θυμάται τη θέση από προηγούμενη επίσκεψη
+        if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+        window.scrollTo(0, 0);
+
         /**
          * 1. WEB AUDIO SYNTHESIZER (χωρίς εξωτερικά αρχεία ήχου)
          */
